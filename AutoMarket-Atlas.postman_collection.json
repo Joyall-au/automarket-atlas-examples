@@ -1,0 +1,265 @@
+{
+  "info": {
+    "name": "AutoMarket Atlas free vehicle data examples",
+    "description": "Run public market, sandbox and coverage requests. This collection does not require an Atlas key.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "https://automarketatlas.com",
+      "type": "string"
+    }
+  ],
+  "item": [
+    {
+      "name": "List supported markets",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          },
+          {
+            "key": "X-Atlas-Source",
+            "value": "github"
+          }
+        ],
+        "url": {
+          "raw": "{{baseUrl}}/v1/markets",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "v1",
+            "markets"
+          ],
+          "query": []
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Read USD pricing",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          },
+          {
+            "key": "X-Atlas-Source",
+            "value": "github"
+          }
+        ],
+        "url": {
+          "raw": "{{baseUrl}}/v1/pricing",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "v1",
+            "pricing"
+          ],
+          "query": []
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Read German price history",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          },
+          {
+            "key": "X-Atlas-Source",
+            "value": "github"
+          }
+        ],
+        "url": {
+          "raw": "{{baseUrl}}/v1/markets/DE/trends",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "v1",
+            "markets",
+            "DE",
+            "trends"
+          ],
+          "query": []
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Run the German sandbox example",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          },
+          {
+            "key": "X-Atlas-Source",
+            "value": "github"
+          }
+        ],
+        "url": {
+          "raw": "{{baseUrl}}/v1/sandbox/valuation?market=DE",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "v1",
+            "sandbox",
+            "valuation"
+          ],
+          "query": [
+            {
+              "key": "market",
+              "value": "DE"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Check 2022 RAM 1500 coverage in the US",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          },
+          {
+            "key": "X-Atlas-Source",
+            "value": "github"
+          }
+        ],
+        "url": {
+          "raw": "{{baseUrl}}/v1/market/availability?country=US&make=RAM&model=1500&year=2022&mileage_km=75000",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "v1",
+            "market",
+            "availability"
+          ],
+          "query": [
+            {
+              "key": "country",
+              "value": "US"
+            },
+            {
+              "key": "make",
+              "value": "RAM"
+            },
+            {
+              "key": "model",
+              "value": "1500"
+            },
+            {
+              "key": "year",
+              "value": "2022"
+            },
+            {
+              "key": "mileage_km",
+              "value": "75000"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Check 2022 RAM 1500 coverage in Canada",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          },
+          {
+            "key": "X-Atlas-Source",
+            "value": "github"
+          }
+        ],
+        "url": {
+          "raw": "{{baseUrl}}/v1/market/availability?country=CA&make=RAM&model=1500&year=2022&mileage_km=75000",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "v1",
+            "market",
+            "availability"
+          ],
+          "query": [
+            {
+              "key": "country",
+              "value": "CA"
+            },
+            {
+              "key": "make",
+              "value": "RAM"
+            },
+            {
+              "key": "model",
+              "value": "1500"
+            },
+            {
+              "key": "year",
+              "value": "2022"
+            },
+            {
+              "key": "mileage_km",
+              "value": "75000"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Download the published RAM 1500 benchmark",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          },
+          {
+            "key": "X-Atlas-Source",
+            "value": "github"
+          }
+        ],
+        "url": {
+          "raw": "{{baseUrl}}/research/us-canada-2022-ram-1500-prices-by-mileage-november-2026/data.json",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "research",
+            "us-canada-2022-ram-1500-prices-by-mileage-november-2026",
+            "data.json"
+          ],
+          "query": []
+        }
+      },
+      "response": []
+    }
+  ]
+}

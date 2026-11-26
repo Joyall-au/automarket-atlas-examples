@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.automarketatlas/vehicle-data",
+  "title": "AutoMarket Atlas",
+  "description": "Used-car valuation and pricing trends by market, vehicle year, and mileage over REST and MCP.",
+  "version": "0.2.1",
+  "websiteUrl": "https://automarketatlas.com/for-agents?source=mcp_registry",
+  "repository": {
+    "url": "https://github.com/Joyall-au/automarket-atlas-examples",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://automarketatlas.com/mcp"
+    }
+  ]
+}
